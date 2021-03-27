@@ -1,5 +1,5 @@
 # This is page for list of issues!
 
-**List of Bugs**
+## **List of Bugs**
 
-**List of Missing parts**
+## **List of Missing parts**
