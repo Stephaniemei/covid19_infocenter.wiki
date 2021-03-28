@@ -7,3 +7,5 @@
 * Home.html and page1.html didn't link to Menu 2, Menu 3 and Menu 4.
 
 * No content given in home.html and page1.html page.
+
+* There is no footer in the webpages.
