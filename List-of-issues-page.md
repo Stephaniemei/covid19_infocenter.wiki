@@ -6,6 +6,8 @@
 
 * Home.html and page1.html didn't link to Menu 2, Menu 3 and Menu 4.
 
+* Page1.html should add a .active class in line 42 and remove the .active class in line 37.
+
 * Missing page 2, page 3, and page 4.
 
 * No content given in home.html and page1.html page.
