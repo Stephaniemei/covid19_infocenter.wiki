@@ -12,4 +12,6 @@
 
 * No content given in home.html and page1.html page.
 
+* Menu is not highlighted in other pages.
+
 * There is no footer in the webpages.
