@@ -15,3 +15,5 @@
 * Menu is not highlighted in other pages.
 
 * There is no footer in the webpages.
+
+* The <br> tag did not make any changes to the webpage.(From line 76 to line 83)
