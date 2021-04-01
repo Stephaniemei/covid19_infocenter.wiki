@@ -16,4 +16,4 @@
 
 * There is no footer in the webpages.
 
-* The <br> tag did not make any changes to the webpage.(From line 76 to line 83)
+* The br tag did not make any changes to the webpage.(From line 76 to line 83)
