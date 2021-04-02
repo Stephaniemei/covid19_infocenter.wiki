@@ -8,7 +8,7 @@
 
 * Page1.html should add a .active class in line 42 and remove the .active class in line 37.
 
-* The title in page1.html needs to be changed.
+* The title for page1.html needs to be changed.
 
 * Missing page 2, page 3, and page 4.
 
